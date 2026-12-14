@@ -1,0 +1,14 @@
+.openai/
+.vercel/
+.env
+.env.*
+node_modules/
+dist/
+qa-*.html
+*.log
+*.bak
+*.zip
+*.php
+*.sql
+*.pptx
+*study-notes*.txt
